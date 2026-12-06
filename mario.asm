@@ -135,7 +135,7 @@ T_FLAGBASE  equ 13
 T_POLETOP   equ 14
 T_CASTLE    equ 15
 
-; ---------------- variables ----------------
+------Documented memory layout and variable groups-----
 ; interrupts and memory
 oldint8off:   dw 0
 oldint8seg:   dw 0
