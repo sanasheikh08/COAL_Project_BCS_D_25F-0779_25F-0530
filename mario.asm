@@ -2357,6 +2357,7 @@ addlife_end:
 ; inputs:  none
 ; outputs: score or lives, stompchain goes up
 ; changes: none
+;Show the points as a pop-up above the enemy for about 1 sec. This is a small varaible set and a draw call
 StompScore:
     push ax
     push bx
