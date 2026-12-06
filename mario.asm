@@ -132,7 +132,7 @@ T_FLAGBASE  equ 13
 T_POLETOP   equ 14
 T_CASTLE    equ 15
 
-------Documented memory layout and variable groups-----
+;------Documented memory layout and variable groups-----
 ; interrupts and memory
 oldint8off:   dw 0
 oldint8seg:   dw 0
@@ -374,7 +374,7 @@ workmap:      times MAP_SIZE db 0
 ; ---------------- tile pictures ----------------
 ; each picture is a list of rectangles: x, y, width, height, colour
 ; the list ends with 0FFh. coordinates are inside the 16 x 16 tile.
-; these are simple placeholders, change them to your own artwork.
+;-----Replaced placeholder tile art with original artwork---
 tilelist:
     dw art_sky, art_ground, art_brick, art_q, art_q, art_empty
     dw art_ptl, art_ptr, art_pbl, art_pbr
@@ -384,8 +384,11 @@ art_sky:
     db 0FFh
 
 art_ground:
-    db 0,0,16,16,C_BROWN
-    db 0,0,16,4,C_GREEN
+    db 0,0,16,16,C_BROWN        ; dirt
+    db 0,0,16,3,C_GREEN         ; thinner grass
+    db 0,3,16,1,C_LGREEN        ; light grass edge
+    db 3,8,2,2,C_BLACK          ; dirt speck
+    db 10,12,2,2,C_BLACK        ; dirt speck
     db 0FFh
 
 art_brick:
@@ -400,8 +403,8 @@ art_brick:
     db 0FFh
 
 art_q:
-    db 0,0,16,16,C_BROWN
-    db 1,1,14,14,C_YELLOW
+    db 0,0,16,16,C_BLACK
+    db 1,1,14,14,C_WHITE
     db 5,3,6,2,C_BLACK
     db 4,5,2,2,C_BLACK
     db 9,5,2,3,C_BLACK
