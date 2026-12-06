@@ -355,6 +355,7 @@ testcolors:   db C_SKY, C_GREEN, C_LGREEN, C_BROWN, C_RED, C_LRED, C_YELLOW, C_W
 ; (codes 0 to 12 are the same as Appendix A.2, 13 to 15 are extra)
 ; InitLevel turns the characters into tile codes.
 ; each row is 60 columns, written as 6 pieces of 10
+;---Adjusted level layout to meet Section 5.15 and reachability---
 origmap:
     db '0000000000','0000000000','0000000000','0000000000','0000000000','0000000000'   ; row 0 (hud)
     db '0000000000','0000000000','0000000000','0000000000','0000000000','0000000000'   ; row 1
