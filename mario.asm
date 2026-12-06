@@ -3530,6 +3530,7 @@ mar_end:
 ; inputs:  none
 ; outputs: none
 ; changes: none
+; 
 DrawHUD:
     push ax
     push 0
@@ -3769,6 +3770,7 @@ sprt_end:
 ; inputs:  none
 ; outputs: none
 ; changes: none
+; Added debug key F(scan code 21h)that Moves mario near the flag so to test high and low flag touches quickly.
 DebugKeys:
     push ax
     mov al, [keystate + KEY_T]
