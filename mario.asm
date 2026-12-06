@@ -1,6 +1,3 @@
-; mario.asm - modules 1 to 8
-; build: nasm mario.asm -f bin -o MARIO.COM
-
 org 100h
 
 jmp main
