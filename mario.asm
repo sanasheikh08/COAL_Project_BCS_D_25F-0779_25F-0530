@@ -4588,6 +4588,7 @@ stc_end:
 ; inputs:  none
 ; outputs: gamestate
 ; changes: none
+;Added both coin and time with DrawNumber 
 StateGameOver:
     push ax
     push KEY_ENTER
