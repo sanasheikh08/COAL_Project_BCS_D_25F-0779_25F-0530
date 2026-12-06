@@ -869,6 +869,7 @@ freememory_end:
     pop ax
     ret
 
+;-----Tested and documented interrupt handlers and clean exit----
 ; name:    TimerHandler
 ; purpose: our INT 8, runs 30 times a second. It counts the tick, then
 ;          calls the original handler 18.2 times a second (chaining) so the
