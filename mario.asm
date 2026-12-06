@@ -4506,6 +4506,7 @@ stw_draw:
 ; inputs:  none
 ; outputs: gamestate
 ; changes: none
+;Add the final-score row and show the score before the bonus. 
 StateComplete:
     push ax
     push KEY_ENTER
